@@ -1,4 +1,4 @@
-/* nav-footer.js V0.2 – iQuess Consulting bv brand */
+/* nav-footer.js V0.2 – IQUESS Consulting bv brand */
 
 function getNavHTML(activePage) {
   const pages = [
@@ -13,7 +13,7 @@ function getNavHTML(activePage) {
   return `
   <nav>
     <a href="index.html" class="nav-logo brand-lockup">
-      <img src="images/logo.png" alt="iQuess Consulting Logo">
+      <img src="images/logo.png" alt="IQUESS Consulting Logo">
       <div class="brand-lockup-text">
         <span class="brand-lockup-main">IQUESS</span>
         <span class="brand-lockup-sub">Consulting</span>
@@ -42,7 +42,7 @@ function getFooterHTML() {
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="footer-logo-row brand-lockup on-dark">
-            <img src="images/logo.png" alt="iQuess Consulting Logo">
+            <img src="images/logo.png" alt="IQUESS Consulting Logo">
             <div class="brand-lockup-text">
               <span class="brand-lockup-main">IQUESS</span>
               <span class="brand-lockup-sub">Consulting</span>
@@ -60,7 +60,7 @@ function getFooterHTML() {
         </div>
         <div class="footer-col">
           <h4 id="footer-contact-title">Contact</h4>
-          <a>iQuess Consulting bv</a>
+          <a>IQUESS Consulting bv</a>
           <a href="mailto:Info@IQCS.be">Info@IQCS.be</a>
           <a href="tel:+32498889269">+32 498 889 269</a>
           <a>Jan Frans Willemsstraat 2</a>

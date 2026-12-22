@@ -1,4 +1,4 @@
-/* main.js V0.2 – iQuess Consulting bv */
+/* main.js V0.2 – IQUESS Consulting bv */
 
 const i18n = {
   nl: {
