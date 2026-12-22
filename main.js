@@ -6,7 +6,7 @@ const i18n = {
     footer: {
       tagline: 'Senior consultancy gespecialiseerd in digitale transformatie, ERP-implementaties en strategisch management.',
       nav: 'Navigatie', contact: 'Contact',
-      rights: '© 2025 IQCS bv. Alle rechten voorbehouden.',
+      rights: `© ${new Date().getFullYear()} IQCS bv. Alle rechten voorbehouden.`,
       privacy: 'Privacybeleid'
     }
   },
@@ -15,7 +15,7 @@ const i18n = {
     footer: {
       tagline: 'Senior consultancy specialising in digital transformation, ERP implementations and strategic management.',
       nav: 'Navigation', contact: 'Contact',
-      rights: '© 2025 IQCS bv. All rights reserved.',
+      rights: `© ${new Date().getFullYear()} IQCS bv. All rights reserved.`,
       privacy: 'Privacy Policy'
     }
   }
