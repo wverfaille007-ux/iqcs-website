@@ -60,10 +60,13 @@ function getFooterHTML() {
         </div>
         <div class="footer-col">
           <h4 id="footer-contact-title">Contact</h4>
+          <a>iQuess Consulting bv</a>
           <a href="mailto:Info@IQCS.be">Info@IQCS.be</a>
           <a href="tel:+32498889269">+32 498 889 269</a>
           <a>Jan Frans Willemsstraat 2</a>
           <a>8550 Zwevegem, België</a>
+          <a data-nl="BTW BE 0861.760.272" data-en="VAT BE 0861.760.272">BTW BE 0861.760.272</a>
+          <a data-nl="RPR Gent, afdeling Kortrijk" data-en="RPR (register of legal entities) Ghent, Kortrijk division">RPR Gent, afdeling Kortrijk</a>
         </div>
       </div>
       <div class="footer-bottom">
